@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Stop listing `timeless_logs` and `timeless_traces` as `included_applications`.
+  They are ordinary dependencies that the application starts and monitors;
+  declaring them as included as well made `mix release` reject the release
+  assembly (`listed both as a regular application and as an included
+  application`).
+
 This changelog starts at 2.0.0; earlier releases are recorded by git
 tags (through v1.5.8; 1.5.9–1.5.18 shipped untagged).
 

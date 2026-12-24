@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.0.5 (2026-12-24)
 
 - Stop listing `timeless_logs` and `timeless_traces` as `included_applications`.
   They are ordinary dependencies that the application starts and monitors;

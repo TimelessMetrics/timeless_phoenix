@@ -105,7 +105,7 @@ mix igniter.install timeless_phoenix --storage memory
 TimelessPhoenix 2.x does not serve signal HTTP APIs from its embedded engines.
 For Grafana, curl, or OTLP access, run the `timeless-metrics-api`,
 `timeless-logs-api`, and `timeless-traces-api` services from the
-`timeless-libsql` release bundle against the same data directories.
+`timeless-sqlite` release bundle against the same data directories.
 | `--metrics-port` | Metrics port (default 8428) |
 | `--logs-port` | Logs port (default 9428) |
 | `--traces-port` | Traces port (default 10428) |
@@ -198,7 +198,7 @@ live_dashboard "/dashboard",
 
 ### Process accounting
 
-With [`timeless_beam_acct`](https://github.com/awksedgreep/timeless_beam_acct)
+With [`timeless_beam_acct`](https://github.com/TimelessMetrics/timeless_beam_acct)
 among the dependencies, the dashboard has a fourth page, **TimelessAcct**:
 recordings of the processes of a node, started, stopped, and gone through
 from the page. `dashboard_pages/1` includes it whenever the package is

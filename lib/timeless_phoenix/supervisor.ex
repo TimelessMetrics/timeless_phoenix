@@ -39,7 +39,7 @@ defmodule TimelessPhoenix.Supervisor do
       raise ArgumentError,
             "timeless_phoenix 2.0 no longer serves signal HTTP APIs from the embedded " <>
               "engines. Remove the :http option and run the timeless-metrics-api / " <>
-              "timeless-logs-api / timeless-traces-api services from the timeless-libsql " <>
+              "timeless-logs-api / timeless-traces-api services from the timeless-sqlite " <>
               "release bundle against the same data directories instead — embedded and " <>
               "Rust modes share one storage format. See the production guide."
     end
@@ -54,7 +54,7 @@ defmodule TimelessPhoenix.Supervisor do
 
     claim_embedded_singletons!(logs_embedded? or traces_embedded?)
 
-    # The metrics package ships the timeless-libsql extension with its
+    # The metrics package ships the timeless-sqlite extension with its
     # precompiled natives; logs and traces load the same .so.
     shared_extension =
       Application.app_dir(:timeless_metrics, "priv/native/timeless_sqlite_ext.so")
@@ -63,7 +63,7 @@ defmodule TimelessPhoenix.Supervisor do
          not File.regular?(shared_extension) do
       raise ArgumentError,
             "timeless_phoenix cannot start the embedded stores because the bundled " <>
-              "timeless-libsql extension is missing: #{shared_extension}"
+              "timeless-sqlite extension is missing: #{shared_extension}"
     end
 
     metrics_dir = Path.join(data_dir, "metrics")

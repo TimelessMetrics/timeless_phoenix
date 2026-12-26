@@ -13,7 +13,7 @@ tags (through v1.5.8; 1.5.9–1.5.18 shipped untagged).
 
 ## 2.0.4 (2026-10-04)
 
-**Requires `timeless_metrics >= 6.6.8`, which bundles timeless-libsql
+**Requires `timeless_metrics >= 6.6.8`, which bundles timeless-sqlite
 0.8.9** for all three signals. A store whose series come and go no longer
 grows its chunk count without bound or keeps a core busy compacting, and
 selective metrics reads are faster on a large catalog; no interface
@@ -66,7 +66,7 @@ returns `{verdict, report}` with `:ok` | `:warn` | `:error`.
 ## 2.0.0 (2026-08-09)
 
 **The libSQL release.** All three embedded signals now run on in-process
-engines over the timeless-libsql v0.5.0 extension (metrics 6.4, logs
+engines over the timeless-sqlite v0.5.0 extension (metrics 6.4, logs
 1.7, traces 1.6): one SQLite file per signal, dashboard reads stay
 in-process (no HTTP hop), rich log messages get CLP codec-8 template
 compression, and embedded hosts share ONE on-disk format with the Rust
@@ -78,7 +78,7 @@ start-the-other, never a data migration.
 - **`:http` is removed.** The embedded Elixir engines no longer serve
   signal HTTP APIs; passing `:http` raises with guidance. Run the
   `timeless-metrics-api` / `timeless-logs-api` / `timeless-traces-api`
-  services from the timeless-libsql release bundle against the same data
+  services from the timeless-sqlite release bundle against the same data
   directories instead.
 - **`engine: :rust` is no longer hard-coded for metrics.** Metrics uses
   its library default (libSQL). Existing hosts convert automatically on

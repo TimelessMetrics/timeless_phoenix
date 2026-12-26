@@ -42,7 +42,7 @@ mix deps.get
 
 # 2. Add TimelessPhoenix dependency (not on Hex yet)
 # Add to mix.exs deps:
-#   {:timeless_phoenix, github: "awksedgreep/timeless_phoenix"}
+#   {:timeless_phoenix, github: "TimelessMetrics/timeless_phoenix"}
 # And igniter
 #   {:igniter, "~> 0.6", only: [:dev]}
 mix deps.get

@@ -12,7 +12,7 @@ stay:
 |---|---|---|
 | Owner of each signal DB | the host BEAM process | one Rust server per signal (`timeless-*-api`) |
 | Pitch | "no external infrastructure required" | production data plane, bounded admission, capability handshake |
-| Storage engines | metrics `:rust` (pinned here) or `:libsql`; logs/traces Elixir block stores | timeless-libsql extension only, via the Rust owners |
+| Storage engines | metrics `:rust` (pinned here) or `:libsql`; logs/traces Elixir block stores | timeless-sqlite extension only, via the Rust owners |
 | Right for | single-node apps, demos, small installs | the Stack, the modem fleet, anything multi-service |
 
 The failure mode is not either methodology — it is a node where BOTH think

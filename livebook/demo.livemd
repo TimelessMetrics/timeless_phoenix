@@ -8,9 +8,9 @@ Works from a Livebook container or any machine — deps are pulled from GitHub.
 ```elixir
 Mix.install(
   [
-    {:timeless_metrics, github: "awksedgreep/timeless_metrics"},
-    {:timeless_logs, github: "awksedgreep/timeless_logs"},
-    {:timeless_traces, github: "awksedgreep/timeless_traces"},
+    {:timeless_metrics, github: "TimelessMetrics/timeless_metrics"},
+    {:timeless_logs, github: "TimelessMetrics/timeless_logs"},
+    {:timeless_traces, github: "TimelessMetrics/timeless_traces"},
     {:kino, "~> 0.14"}
   ],
   config: [

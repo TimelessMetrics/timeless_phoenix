@@ -12,8 +12,8 @@ defmodule TimelessPhoenix.MixProject do
       deps: deps(),
       description:
         "Unified observability for Phoenix: persistent metrics, logs, and traces in LiveDashboard.",
-      source_url: "https://github.com/awksedgreep/timeless_phoenix",
-      homepage_url: "https://github.com/awksedgreep/timeless_phoenix",
+      source_url: "https://github.com/TimelessMetrics/timeless_phoenix",
+      homepage_url: "https://github.com/TimelessMetrics/timeless_phoenix",
       package: package(),
       docs: docs()
     ]
@@ -30,7 +30,7 @@ defmodule TimelessPhoenix.MixProject do
       maintainers: ["Mark Cotner"],
       files: ~w(lib .formatter.exs mix.exs README.md LICENSE),
       licenses: ["MIT"],
-      links: %{"GitHub" => "https://github.com/awksedgreep/timeless_phoenix"}
+      links: %{"GitHub" => "https://github.com/TimelessMetrics/timeless_phoenix"}
     ]
   end
 

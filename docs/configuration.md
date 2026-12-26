@@ -69,7 +69,7 @@ Forwarded via the `:timeless` key. Common options:
 | `:raw_retention_seconds` | `604_800` (7 days) | Raw data retention |
 | `:daily_retention_seconds` | `31_536_000` (365 days) | Daily rollup retention |
 
-See [TimelessMetrics Configuration](https://github.com/awksedgreep/timeless_metrics/blob/main/docs/configuration.md) for the full reference.
+See [TimelessMetrics Configuration](https://github.com/TimelessMetrics/timeless_metrics/blob/main/docs/configuration.md) for the full reference.
 
 ### TimelessLogs options
 
@@ -84,7 +84,7 @@ Forwarded via the `:timeless_logs` key. Set as application env before the app st
 | `:retention_max_age` | `604_800` (7 days) | Max log age in seconds |
 | `:retention_max_size` | `536_870_912` (512 MB) | Max storage size |
 
-See [TimelessLogs Configuration](https://github.com/awksedgreep/timeless_logs/blob/main/docs/configuration.md) for the full reference.
+See [TimelessLogs Configuration](https://github.com/TimelessMetrics/timeless_logs/blob/main/docs/configuration.md) for the full reference.
 
 ### TimelessTraces options
 
@@ -99,7 +99,7 @@ Forwarded via the `:timeless_traces` key. Set as application env before the app 
 | `:retention_max_age` | `604_800` (7 days) | Max span age in seconds |
 | `:retention_max_size` | `536_870_912` (512 MB) | Max storage size |
 
-See [TimelessTraces Configuration](https://github.com/awksedgreep/timeless_traces/blob/main/docs/configuration.md) for the full reference.
+See [TimelessTraces Configuration](https://github.com/TimelessMetrics/timeless_traces/blob/main/docs/configuration.md) for the full reference.
 
 ### Reporter options
 

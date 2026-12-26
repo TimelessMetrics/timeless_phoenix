@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.6 (2026-12-26)
+
+- Point package metadata and repository links at the `TimelessMetrics`
+  organization. No runtime changes.
+
 ## 2.0.5 (2026-12-24)
 
 - Stop listing `timeless_logs` and `timeless_traces` as `included_applications`.

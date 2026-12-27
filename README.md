@@ -9,9 +9,9 @@
 <h3 align="center">Unified Observability for Phoenix</h3>
 
 <p align="center">
-  <a href="https://hex.pm/packages/timeless_phoenix"><img src="https://img.shields.io/hexpm/v/timeless_phoenix.svg" alt="Hex.pm"></a>
-  <a href="https://hexdocs.pm/timeless_phoenix"><img src="https://img.shields.io/badge/docs-hexdocs-blue.svg" alt="Docs"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/hexpm/l/timeless_phoenix.svg" alt="License"></a>
+  <a href="https://hex.pm/packages/timeless_phoenix"><img src="https://raw.githubusercontent.com/TimelessMetrics/timeless_phoenix/main/docs/badges/hex.svg" alt="Hex.pm"></a>
+  <a href="https://hexdocs.pm/timeless_phoenix"><img src="https://raw.githubusercontent.com/TimelessMetrics/timeless_phoenix/main/docs/badges/docs.svg" alt="Docs"></a>
+  <a href="LICENSE"><img src="https://raw.githubusercontent.com/TimelessMetrics/timeless_phoenix/main/docs/badges/license.svg" alt="License"></a>
 </p>
 
 ---
